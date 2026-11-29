@@ -26,10 +26,10 @@ function ssh_to() {
 for i in {1..1}; do
     cat <<EOF | uvt-kvm create \
         --machine-type q35 \
-        --cpu 52 \
+        --cpu 62 \
         --host-passthrough \
-        --memory 245760 \
-        --disk 1200 \
+        --memory 376832 \
+        --disk 1300 \
         --ephemeral-disk 200 \
         --unsafe-caching \
         --network-config /dev/stdin \
