@@ -30,7 +30,6 @@ for i in {1..1}; do
         --host-passthrough \
         --memory 376832 \
         --disk 1300 \
-        --ephemeral-disk 200 \
         --unsafe-caching \
         --network-config /dev/stdin \
         --no-start \
