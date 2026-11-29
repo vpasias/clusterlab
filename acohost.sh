@@ -35,7 +35,7 @@ for i in {1..1}; do
         --network-config /dev/stdin \
         --no-start \
         "node-${i}.cloud.ds.dev" \
-        release=resolute
+        release=noble
 network:
   version: 2
   ethernets:
