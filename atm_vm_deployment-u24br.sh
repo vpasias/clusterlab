@@ -76,6 +76,9 @@ network:
       nameservers:
         addresses:
           - 10.0.123.1
+    enp9s0:
+      dhcp4: false
+      dhcp6: false
   bridges:
     br-ex:
       interfaces:
@@ -112,6 +115,9 @@ network:
       nameservers:
         addresses:
           - 10.0.123.1
+    enp9s0:
+      dhcp4: false
+      dhcp6: false
   bridges:
     br-ex:
       interfaces:
@@ -148,6 +154,9 @@ network:
       nameservers:
         addresses:
           - 10.0.123.1
+    enp9s0:
+      dhcp4: false
+      dhcp6: false
   bridges:
     br-ex:
       interfaces:
