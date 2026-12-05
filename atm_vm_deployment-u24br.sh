@@ -76,12 +76,10 @@ network:
       nameservers:
         addresses:
           - 10.0.123.1
-    enp9s0:
-      dhcp4: false
-      dhcp6: false
-      accept-ra: false
-      addresses:
-        - 10.0.124.1${i}/24
+  bridges:
+    br-ex:
+      interfaces:
+        - enp9s0
 EOF
 done
 
@@ -114,12 +112,10 @@ network:
       nameservers:
         addresses:
           - 10.0.123.1
-    enp9s0:
-      dhcp4: false
-      dhcp6: false
-      accept-ra: false
-      addresses:
-        - 10.0.124.2${i}/24
+  bridges:
+    br-ex:
+      interfaces:
+        - enp9s0
 EOF
 done
 
@@ -152,12 +148,10 @@ network:
       nameservers:
         addresses:
           - 10.0.123.1
-    enp9s0:
-      dhcp4: false
-      dhcp6: false
-      accept-ra: false
-      addresses:
-        - 10.0.124.3${i}/24
+  bridges:
+    br-ex:
+      interfaces:
+        - enp9s0
 EOF
 done
 
