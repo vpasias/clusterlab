@@ -83,6 +83,11 @@ network:
     br-ex:
       interfaces:
         - enp9s0
+      dhcp4: false
+      dhcp6: false
+      parameters:
+        stp: false
+        forward-delay: 0
 EOF
 done
 
@@ -122,6 +127,11 @@ network:
     br-ex:
       interfaces:
         - enp9s0
+      dhcp4: false
+      dhcp6: false
+      parameters:
+        stp: false
+        forward-delay: 0
 EOF
 done
 
@@ -161,6 +171,11 @@ network:
     br-ex:
       interfaces:
         - enp9s0
+      dhcp4: false
+      dhcp6: false
+      parameters:
+        stp: false
+        forward-delay: 0
 EOF
 done
 
